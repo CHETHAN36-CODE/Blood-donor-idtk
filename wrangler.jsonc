@@ -1,9 +1,9 @@
 
 {
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "blood-donor-idtk",
   "compatibility_date": "2026-12-22",
   "assets": {
-    "directory": "./public"
+    "directory": "."
   }
 }
-
