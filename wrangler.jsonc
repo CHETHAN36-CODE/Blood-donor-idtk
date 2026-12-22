@@ -2,8 +2,18 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "blood-donor-idtk",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-22",
   "assets": {
-    "directory": "."
-  }
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "blood-donor-db",
+      "database_id": "9944146a-3959-49cb-b4bc-061b7febc52e"
+    }
+  ]
 }
+
