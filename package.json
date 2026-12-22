@@ -1,5 +1,7 @@
 
 {
+  "name": "blood-donor-idtk",
+  "private": true,
   "scripts": {
     "deploy": "wrangler deploy"
   },
@@ -7,3 +9,4 @@
     "wrangler": "^4.0.0"
   }
 }
+
